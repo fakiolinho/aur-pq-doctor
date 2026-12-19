@@ -1,0 +1,17 @@
+pkgbase = pq-doctor-bin
+	pkgdesc = Post-quantum readiness audit for hosts, endpoints, containers, Kubernetes and clouds
+	pkgver = 0.24.0
+	pkgrel = 1
+	url = https://fakiolinho.github.io/pq-doctor/
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = pq-doctor=0.24.0
+	conflicts = pq-doctor
+	options = !strip
+	source_x86_64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.24.0/pq-doctor-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = b41dc6fc0b968a565d66231273b2ad9baefe51310e9ae27349b39c6cad106ac3
+	source_aarch64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.24.0/pq-doctor-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = d35c64082e78a5781b7fa3fcb1e6c89286f0b89c1409a0f45d082c83d712023c
+
+pkgname = pq-doctor-bin
