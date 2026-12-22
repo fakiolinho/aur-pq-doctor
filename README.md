@@ -5,7 +5,7 @@ Arch User Repository package for [pq-doctor](https://github.com/fakiolinho/pq-do
 `PKGBUILD` installs the static release binary for x86_64 and aarch64, plus the
 license, docs, shell completions and man page. The package was built and
 verified in an Arch Linux container for 0.24.0; the version and checksums
-are updated for 0.34.0.
+are updated for 0.39.0.
 
 ## Submit to AUR
 
@@ -16,7 +16,7 @@ git clone ssh://aur@aur.archlinux.org/pq-doctor-bin.git
 cp PKGBUILD .SRCINFO pq-doctor-bin/
 cd pq-doctor-bin
 git add PKGBUILD .SRCINFO
-git commit -m "Initial import of pq-doctor-bin 0.34.0"
+git commit -m "Initial import of pq-doctor-bin 0.39.0"
 git push
 ```
 
