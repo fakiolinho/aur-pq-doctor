@@ -1,17 +1,17 @@
 pkgbase = pq-doctor-bin
 	pkgdesc = Post-quantum readiness audit for hosts, endpoints, containers, Kubernetes and clouds
-	pkgver = 0.47.0
+	pkgver = 0.48.0
 	pkgrel = 1
 	url = https://fakiolinho.github.io/pq-doctor/
 	arch = x86_64
 	arch = aarch64
 	license = MIT
-	provides = pq-doctor=0.47.0
+	provides = pq-doctor=0.48.0
 	conflicts = pq-doctor
 	options = !strip
-	source_x86_64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.47.0/pq-doctor-x86_64-unknown-linux-musl.tar.gz
-	sha256sums_x86_64 = aba790195548e492f041a0f80f99aa5278fe0d2f3ee2e84cda10e351b8610f82
-	source_aarch64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.47.0/pq-doctor-aarch64-unknown-linux-musl.tar.gz
-	sha256sums_aarch64 = a9204591008a96b6ca4019dfd189020fb9a597118a86a0926f477a487605b5b3
+	source_x86_64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.48.0/pq-doctor-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_x86_64 = f2780d75f25104f6f3e450b377e0f682ffeed792401673fffcc1912709276367
+	source_aarch64 = https://github.com/fakiolinho/pq-doctor/releases/download/v0.48.0/pq-doctor-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_aarch64 = be13bedb52b26613e885882366f322a3ff6d4b4ff204c235c7e4601d5aef4acb
 
 pkgname = pq-doctor-bin
