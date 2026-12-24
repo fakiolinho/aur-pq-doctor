@@ -2,7 +2,7 @@
 
 pkgname=pq-doctor-bin
 _pkgname=pq-doctor
-pkgver=0.54.0
+pkgver=0.56.0
 pkgrel=1
 pkgdesc="Post-quantum readiness audit for hosts, endpoints, containers, Kubernetes and clouds"
 arch=('x86_64' 'aarch64')
@@ -12,9 +12,9 @@ provides=("${_pkgname}=${pkgver}")
 conflicts=("${_pkgname}")
 options=('!strip')
 source_x86_64=("https://github.com/fakiolinho/pq-doctor/releases/download/v${pkgver}/pq-doctor-x86_64-unknown-linux-musl.tar.gz")
-sha256sums_x86_64=('cb8fe447e267c2f57494c80df760839edbfbe5344d2b121347183aab9fe6753b')
+sha256sums_x86_64=('63164181140f9c6944c8c437a660b01d3dc31c1a10b0f840f7ca33f3ad89d6c1')
 source_aarch64=("https://github.com/fakiolinho/pq-doctor/releases/download/v${pkgver}/pq-doctor-aarch64-unknown-linux-musl.tar.gz")
-sha256sums_aarch64=('bf199bdbd9f80005aa72d6444172c4c62d32d67d8f87d4e661a65f84437011ab')
+sha256sums_aarch64=('7959377cb79282556351c0fb81ed988fc79cf7dec3ef753929909885c0655b04')
 
 package() {
   install -Dm755 "${_pkgname}" "${pkgdir}/usr/bin/${_pkgname}"
